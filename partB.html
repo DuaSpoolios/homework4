@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Part B — Memory Matching Game</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="memoryGame.js"></script>
+</head>
+<body>
+
+  <h1>Part B — Memory Matching Game</h1>
+
+  <label>Difficulty:
+    <select id="difficulty">
+      <option value="3000">Easy (3s)</option>
+      <option value="2000">Medium (2s)</option>
+      <option value="1000">Hard (1s)</option>
+    </select>
+  </label>
+
+  <label># of Pairs:
+    <select id="pairs">
+      <option value="4">4 Pairs</option>
+      <option value="6">6 Pairs</option>
+      <option value="8">8 Pairs</option>
+    </select>
+  </label>
+
+  <button id="startGame">START GAME</button>
+
+  <p id="scoreDisplay">Score: 0</p>
+  <p id="adaptiveMessage"></p>
+  <div id="gameBoard"></div>
+
+
+  <div id="leaderboardContainer">
+    <h2>Leaderboard (Top 5)</h2>
+    <ol id="leaderboardList"></ol>
+  </div>
+
+  <hr>
+  <a href="index.html">Back to Part A</a>
+
+</body>
+</html>
